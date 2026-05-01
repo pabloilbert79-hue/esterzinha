@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ester 🖤</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #000, #111, #1a1a1a);
+    color: #fff;
+    overflow-x: hidden;
+}
+
+#start {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 10;
+}
+
+#start button {
+    margin-top: 20px;
+    padding: 14px 28px;
+    border-radius: 999px;
+    border: none;
+    background: #fff;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#conteudo {
+    display: none;
+    animation: fade 1.2s ease;
+}
+
+@keyframes fade {
+    from {opacity:0; transform: translateY(20px);}
+    to {opacity:1; transform: translateY(0);}
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+}
+
+img {
+    width: 260px;
+    border-radius: 20px;
+    margin: 30px 0;
+    box-shadow: 0 0 25px rgba(255,255,255,0.2);
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: left;
+    line-height: 1.9;
+    white-space: pre-line;
+    font-size: 1.1rem;
+}
+
+.botao {
+    margin-top: 30px;
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 999px;
+    background: #fff;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div id="start">
+    <h1>Tem algo pra você 🖤</h1>
+    <button onclick="entrar()">Abrir</button>
+</div>
+
+<div id="conteudo">
+<div class="container">
+
+<h1>Ester</h1>
+
+<img src="ester.jpg" alt="Ester">
+
+<div class="card">
+Ester, minha esterzinha...
+
+A cantora, fotógrafa, pintora, mas acima de tudo, um tesouro para mim, nunca na minha vida imaginei conhecer uma pessoa tão incrível como você, agradeço ao litmatch por isso kkk.
+
+Ester, conhecer você, para mim, foi uma das melhores coisas que já aconteceu na minha vida, depois que lhe vi pela primeira vez, nunca passou pela minha cabeça que quisesse conversar comigo, me deste uma oportunidade das grandes, em.
+
+Durante todo esse tempo que nos conhecemos, você tem sido meu alicerce para praticamente tudo, creio que foi Jesus que me enviou você na hora certa. Uma vez que, você tirou minha depressão, acalmou minhas crises de ansiedade, me fez acreditar onde ninguém acreditou, enfim, você tem sido fundamental na minha vida.
+
+Nossas chamadas de vídeo, vendo você se arrumando para a igreja, vendo você pintando, cantando, nossa, que privilégio, e ainda por cima, tem a mesma profissão que eu (ainda fotografa melhor que eu, hahaha), meus dias contigo tem sido os melhores da minha vida.
+
+Sei que teve momento em que me afastei de ti, por erros meus, mas por incrível que pareça, nunca parei de pensar em você, NUNCA, você é uma das pessoas mais importante da minha vida, meu bem mais precioso.
+
+Só vim aqui te agradecer por tudo e por tanto, tenho orgulho de você, da sua luta, suas conquistas, seus sonhos, tudo que envolve você, você é minha mulher de cânticos 4:7, provérbios 3:15. Não quero te largar nunca, quero estar presente em todos os momentos da sua vida, desde os bons até os ruins, enfim, é isso.
+
+EU TE AMO, ESTERZINHA!
+</div>
+
+<a class="botao" href="https://youtu.be/vCPCfvXjXIs" target="_blank">
+🖤 Ouvir essa música
+</a>
+
+</div>
+</div>
+
+<script>
+function entrar() {
+    document.getElementById("start").style.display = "none";
+    document.getElementById("conteudo").style.display = "block";
+}
+</script>
+
+</body>
+</html>
